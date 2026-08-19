@@ -1,0 +1,2044 @@
+/* =========================================================
+   SFM INDIA PVT. LTD.
+   PREMIUM CORPORATE CLEANING WEBSITE
+========================================================= */
+
+:root {
+
+    --black: #10110f;
+    --dark: #171916;
+    --dark-2: #20231f;
+
+    --gold: #d8b66a;
+    --gold-light: #ead18d;
+
+    --cream: #f5f1e8;
+    --white: #ffffff;
+
+    --muted: #a8aaa4;
+    --border: rgba(255,255,255,0.12);
+
+    --font-heading: "Manrope", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+
+    --container: 1200px;
+}
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar {
+
+    height: 82px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 5%;
+
+    transition: 0.4s ease;
+
+}
+
+.navbar.scrolled {
+
+    background: rgba(16,17,15,0.92);
+
+    backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+
+.logo {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
+.logo-mark {
+
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--gold);
+
+    color: var(--black);
+
+    font-family: var(--font-heading);
+
+    font-size: 23px;
+
+    font-weight: 800;
+
+    border-radius: 50%;
+
+}
+
+.logo-text {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.logo-text span {
+
+    font-family: var(--font-heading);
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    font-size: 20px;
+
+}
+
+.logo-text small {
+
+    color: var(--gold);
+
+    font-size: 7px;
+
+    letter-spacing: 2px;
+
+    margin-top: -2px;
+
+}
+
+
+.navbar nav {
+
+    display: flex;
+
+    gap: 30px;
+
+}
+
+.navbar nav a {
+
+    color: #d4d5d0;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+
+}
+
+.navbar nav a:hover {
+
+    color: var(--gold);
+
+}
+
+
+.nav-button {
+
+    border: 1px solid rgba(216,182,106,0.5);
+
+    padding: 12px 18px;
+
+    border-radius: 50px;
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    transition: 0.3s;
+
+}
+
+.nav-button:hover {
+
+    background: var(--gold);
+
+    color: var(--black);
+
+}
+
+.nav-button span {
+    margin-left: 8px;
+}
+
+
+.menu-btn {
+
+    display: none;
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 25px;
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 140px 8% 100px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10,11,10,0.95),
+            rgba(10,11,10,0.55),
+            rgba(10,11,10,0.3)
+        ),
+        url("images/hero-cleaning.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+.hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 75% 45%,
+            rgba(216,182,106,0.12),
+            transparent 30%
+        );
+
+}
+
+
+.hero-content {
+
+    max-width: 850px;
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.eyebrow {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    letter-spacing: 2.5px;
+
+    font-weight: 600;
+
+    margin-bottom: 25px;
+
+}
+
+
+.pulse {
+
+    width: 8px;
+
+    height: 8px;
+
+    background: var(--gold);
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 0 5px rgba(216,182,106,0.15);
+
+}
+
+
+.hero h1 {
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(60px, 8vw, 110px);
+
+    line-height: 0.98;
+
+    letter-spacing: -5px;
+
+    max-width: 950px;
+
+}
+
+.hero h1 span {
+
+    color: var(--gold);
+
+    display: block;
+
+}
+
+
+.hero p {
+
+    max-width: 650px;
+
+    color: #c3c5bf;
+
+    line-height: 1.8;
+
+    margin: 30px 0;
+
+    font-size: 16px;
+
+}
+
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.btn {
+
+    padding: 16px 24px;
+
+    border-radius: 50px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    transition: 0.35s;
+
+}
+
+
+.btn-gold {
+
+    background: var(--gold);
+
+    color: var(--black);
+
+}
+
+
+.btn-gold:hover {
+
+    background: var(--gold-light);
+
+    transform: translateY(-3px);
+
+}
+
+
+.btn-outline {
+
+    border: 1px solid rgba(255,255,255,0.25);
+
+    color: white;
+
+}
+
+
+.btn-outline:hover {
+
+    border-color: var(--gold);
+
+    color: var(--gold);
+
+}
+
+
+.hero-trust {
+
+    margin-top: 80px;
+
+    display: flex;
+
+    gap: 50px;
+
+}
+
+
+.hero-trust div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+}
+
+
+.hero-trust strong {
+
+    color: white;
+
+    font-size: 22px;
+
+    font-family: var(--font-heading);
+
+}
+
+
+.hero-trust span {
+
+    color: #92958f;
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+}
+
+
+.scroll-indicator {
+
+    position: absolute;
+
+    bottom: 35px;
+
+    right: 5%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    color: #9b9d97;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.scroll-indicator span {
+
+    color: var(--gold);
+
+    font-size: 20px;
+
+}
+
+
+/* =========================================================
+   AWARD STRIP
+========================================================= */
+
+.award-strip {
+
+    min-height: 90px;
+
+    padding: 20px 8%;
+
+    background: var(--gold);
+
+    color: var(--black);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+
+.award-icon {
+
+    font-size: 25px;
+
+}
+
+
+.award-strip small {
+
+    display: block;
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.65;
+
+}
+
+
+.award-strip strong {
+
+    font-family: var(--font-heading);
+
+    font-size: 15px;
+
+}
+
+
+.award-line {
+
+    flex: 1;
+
+    height: 1px;
+
+    background: rgba(0,0,0,0.25);
+
+}
+
+
+.award-year {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+
+/* =========================================================
+   GENERAL
+========================================================= */
+
+.section {
+
+    padding: 120px 8%;
+
+}
+
+
+.section-label {
+
+    display: flex;
+
+    gap: 12px;
+
+    align-items: center;
+
+    color: var(--gold);
+
+    font-size: 10px;
+
+    letter-spacing: 2.5px;
+
+    font-weight: 700;
+
+    margin-bottom: 30px;
+
+}
+
+
+.section-label span {
+
+    width: 28px;
+
+    height: 28px;
+
+    border: 1px solid rgba(216,182,106,0.4);
+
+    border-radius: 50%;
+
+    display: grid;
+
+    place-items: center;
+
+    font-size: 9px;
+
+}
+
+
+.section-heading {
+
+    max-width: 850px;
+
+    margin-bottom: 60px;
+
+}
+
+
+.section-heading h2,
+.about h2,
+.why-content h2,
+.booking h2,
+.contact h2 {
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(38px,5vw,68px);
+
+    line-height: 1.05;
+
+    letter-spacing: -3px;
+
+}
+
+
+.section-heading h2 span,
+.about h2 span,
+.why-content h2 span,
+.booking h2 span,
+.contact h2 span {
+
+    color: var(--gold);
+
+}
+
+
+.section-heading p {
+
+    color: var(--muted);
+
+    max-width: 600px;
+
+    line-height: 1.8;
+
+    margin-top: 25px;
+
+}
+
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about {
+
+    background: var(--cream);
+
+    color: var(--black);
+
+}
+
+
+.about .section-label {
+
+    color: #927536;
+
+}
+
+
+.about-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 100px;
+
+}
+
+
+.about h2 {
+
+    font-size: clamp(40px,5vw,72px);
+
+}
+
+
+.about h2 span {
+
+    color: #9b7a36;
+
+    display: block;
+
+}
+
+
+.about-text {
+
+    padding-top: 10px;
+
+}
+
+
+.about-text p {
+
+    color: #555850;
+
+    line-height: 1.9;
+
+    margin-bottom: 20px;
+
+}
+
+
+.about-text strong {
+
+    color: var(--black);
+
+}
+
+
+.text-link {
+
+    color: #806426;
+
+    font-weight: 700;
+
+    font-size: 13px;
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+}
+
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.stats {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    border-top: 1px solid var(--border);
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+
+.stat {
+
+    padding: 50px 30px;
+
+    text-align: center;
+
+    border-right: 1px solid var(--border);
+
+}
+
+
+.stat:last-child {
+
+    border-right: none;
+
+}
+
+
+.stat strong {
+
+    font-family: var(--font-heading);
+
+    font-size: 42px;
+
+}
+
+
+.stat span {
+
+    color: var(--gold);
+
+    font-size: 25px;
+
+}
+
+
+.stat p {
+
+    color: var(--muted);
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1.5px;
+
+    margin-top: 10px;
+
+}
+
+
+/* =========================================================
+   SERVICES
+========================================================= */
+
+.services {
+
+    background: #121311;
+
+}
+
+
+.service-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 1px;
+
+    background: var(--border);
+
+}
+
+
+.service-card {
+
+    background: #171916;
+
+    padding: 40px;
+
+    min-height: 350px;
+
+    position: relative;
+
+    transition: 0.4s;
+
+}
+
+
+.service-card:hover {
+
+    background: #20231f;
+
+    transform: translateY(-5px);
+
+}
+
+
+.service-card.featured {
+
+    background: #22221d;
+
+}
+
+
+.service-number {
+
+    position: absolute;
+
+    right: 30px;
+
+    top: 30px;
+
+    color: #555850;
+
+    font-size: 11px;
+
+}
+
+
+.service-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    border: 1px solid rgba(216,182,106,0.3);
+
+    border-radius: 50%;
+
+    display: grid;
+
+    place-items: center;
+
+    color: var(--gold);
+
+    font-size: 22px;
+
+    margin-bottom: 55px;
+
+}
+
+
+.service-card h3 {
+
+    font-family: var(--font-heading);
+
+    font-size: 22px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.service-card p {
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+.service-card a {
+
+    position: absolute;
+
+    bottom: 35px;
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   INDUSTRIES
+========================================================= */
+
+.industries {
+
+    background: var(--cream);
+
+    color: var(--black);
+
+}
+
+
+.industries .section-label {
+
+    color: #927536;
+
+}
+
+
+.industry-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 15px;
+
+}
+
+
+.industry-card {
+
+    height: 450px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background-size: cover;
+
+    background-position: center;
+
+    transition: 0.5s;
+
+}
+
+
+.industry-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 30%,
+        rgba(0,0,0,0.9)
+    );
+
+}
+
+
+.industry-card:hover {
+
+    transform: translateY(-8px);
+
+}
+
+
+.hospital {
+
+    background-image: url("images/hospital-cleaning.jpg");
+
+}
+
+
+.education {
+
+    background-image: url("images/school-cleaning.jpg");
+
+}
+
+
+.corporate {
+
+    background-image: url("images/office-cleaning.jpg");
+
+}
+
+
+.commercial {
+
+    background-image: url("images/hero-cleaning.jpg");
+
+}
+
+
+.industry-content {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    left: 25px;
+
+    right: 25px;
+
+    color: white;
+
+}
+
+
+.industry-content small {
+
+    color: var(--gold);
+
+}
+
+
+.industry-content h3 {
+
+    font-family: var(--font-heading);
+
+    font-size: 25px;
+
+    margin: 8px 0;
+
+}
+
+
+.industry-content p {
+
+    color: #d1d1cd;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   WHY SFM
+========================================================= */
+
+.why-us {
+
+    background: #111210;
+
+}
+
+
+.why-grid {
+
+    display: grid;
+
+    grid-template-columns: 0.9fr 1.1fr;
+
+    gap: 100px;
+
+    align-items: center;
+
+}
+
+
+.why-image {
+
+    min-height: 650px;
+
+}
+
+
+.image-card {
+
+    height: 100%;
+
+    min-height: 600px;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent 40%,
+            rgba(0,0,0,0.9)
+        ),
+        url("images/hero-cleaning.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    position: relative;
+
+}
+
+
+.experience {
+
+    position: absolute;
+
+    bottom: 35px;
+
+    left: 35px;
+
+    background: var(--gold);
+
+    color: var(--black);
+
+    width: 130px;
+
+    height: 130px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+.experience strong {
+
+    font-family: var(--font-heading);
+
+    font-size: 40px;
+
+}
+
+
+.experience span {
+
+    text-transform: uppercase;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.why-content > p {
+
+    color: var(--muted);
+
+    line-height: 1.8;
+
+    margin: 25px 0 35px;
+
+    max-width: 600px;
+
+}
+
+
+.feature-list {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+}
+
+
+.feature {
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+
+.feature-icon {
+
+    min-width: 38px;
+
+    height: 38px;
+
+    border: 1px solid rgba(216,182,106,0.3);
+
+    border-radius: 50%;
+
+    color: var(--gold);
+
+    display: grid;
+
+    place-items: center;
+
+}
+
+
+.feature h4 {
+
+    font-family: var(--font-heading);
+
+    font-size: 14px;
+
+    margin-bottom: 7px;
+
+}
+
+
+.feature p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================================
+   FOUNDER
+========================================================= */
+
+.founder {
+
+    background: var(--gold);
+
+    color: var(--black);
+
+}
+
+
+.founder-box {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 100px;
+
+    align-items: center;
+
+}
+
+
+.founder-left > span {
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.founder-left h2 {
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(40px,5vw,65px);
+
+    letter-spacing: -3px;
+
+    line-height: 1;
+
+    margin-top: 20px;
+
+}
+
+
+.founder-left em {
+
+    font-style: normal;
+
+    opacity: 0.55;
+
+}
+
+
+.timeline-year {
+
+    font-family: var(--font-heading);
+
+    font-size: 80px;
+
+    font-weight: 800;
+
+    opacity: 0.18;
+
+}
+
+
+.founder-right h3 {
+
+    font-family: var(--font-heading);
+
+    font-size: 23px;
+
+    margin-top: -20px;
+
+}
+
+
+.founder-right p {
+
+    margin-top: 20px;
+
+    line-height: 1.8;
+
+    max-width: 500px;
+
+    opacity: 0.7;
+
+}
+
+
+/* =========================================================
+   HOME CTA
+========================================================= */
+
+.home-cta {
+
+    min-height: 650px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 100px 8%;
+
+    background:
+        url("images/home-cleaning.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+.home-cta-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(10,11,10,0.95),
+        rgba(10,11,10,0.55)
+    );
+
+}
+
+
+.home-cta-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 700px;
+
+}
+
+
+.home-cta h2 {
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(45px,6vw,75px);
+
+    line-height: 1;
+
+    letter-spacing: -4px;
+
+}
+
+
+.home-cta h2 span {
+
+    display: block;
+
+    color: var(--gold);
+
+}
+
+
+.home-cta p {
+
+    max-width: 550px;
+
+    color: #c2c4be;
+
+    line-height: 1.8;
+
+    margin: 25px 0 35px;
+
+}
+
+
+/* =========================================================
+   BOOKING
+========================================================= */
+
+.booking {
+
+    background: var(--cream);
+
+    color: var(--black);
+
+}
+
+
+.booking-grid {
+
+    display: grid;
+
+    grid-template-columns: 0.85fr 1.15fr;
+
+    gap: 100px;
+
+    align-items: start;
+
+}
+
+
+.booking .section-label {
+
+    color: #927536;
+
+}
+
+
+.booking-info > p {
+
+    color: #64665f;
+
+    line-height: 1.8;
+
+    margin: 30px 0;
+
+    max-width: 500px;
+
+}
+
+
+.contact-direct {
+
+    border-top: 1px solid #d8d5cb;
+
+    margin-top: 40px;
+
+    padding-top: 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+.contact-direct span {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #777970;
+
+}
+
+
+.contact-direct a {
+
+    font-family: var(--font-heading);
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+}
+
+
+.contact-direct .whatsapp-link {
+
+    color: #8b6d2e;
+
+    font-size: 13px;
+
+}
+
+
+.booking-form {
+
+    background: #191b18;
+
+    color: white;
+
+    padding: 45px;
+
+}
+
+
+.form-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 35px;
+
+}
+
+
+.form-title span {
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.form-title small {
+
+    color: var(--muted);
+
+}
+
+
+.form-row {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+
+}
+
+
+.input-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.input-group label {
+
+    font-size: 10px;
+
+    color: #aaa;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+}
+
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+
+    background: #232620;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    color: white;
+
+    padding: 15px;
+
+    outline: none;
+
+    border-radius: 2px;
+
+    resize: vertical;
+
+}
+
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+
+    border-color: var(--gold);
+
+}
+
+
+.input-group select option {
+
+    background: #20231f;
+
+}
+
+
+.submit-btn {
+
+    width: 100%;
+
+    padding: 17px;
+
+    background: var(--gold);
+
+    color: var(--black);
+
+    border: none;
+
+    cursor: pointer;
+
+    font-weight: 700;
+
+    border-radius: 50px;
+
+    transition: 0.3s;
+
+}
+
+
+.submit-btn:hover {
+
+    background: var(--gold-light);
+
+    transform: translateY(-2px);
+
+}
+
+
+.submit-btn span {
+
+    margin-left: 10px;
+
+}
+
+
+.form-note {
+
+    font-size: 9px;
+
+    color: #777;
+
+    text-align: center;
+
+    margin-top: 15px;
+
+}
+
+
+.success-message {
+
+    display: none;
+
+    margin-top: 20px;
+
+    padding: 14px;
+
+    border: 1px solid rgba(216,182,106,0.4);
+
+    color: var(--gold);
+
+    text-align: center;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact {
+
+    background: #0b0c0b;
+
+}
+
+
+.contact-inner {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 100px;
+
+    align-items: end;
+
+}
+
+
+.contact-details {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+}
+
+
+.contact-details div {
+
+    border-top: 1px solid var(--border);
+
+    padding-top: 20px;
+
+}
+
+
+.contact-details small {
+
+    display: block;
+
+    color: #777;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.contact-details a {
+
+    font-family: var(--font-heading);
+
+    font-size: 16px;
+
+    color: var(--gold);
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+
+    background: #080908;
+
+    padding: 70px 8% 25px;
+
+}
+
+
+.footer-top {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 100px;
+
+    padding-bottom: 60px;
+
+}
+
+
+.footer-brand p {
+
+    color: #777;
+
+    max-width: 350px;
+
+    line-height: 1.7;
+
+    font-size: 12px;
+
+    margin-top: 20px;
+
+}
+
+
+.footer-links {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 30px;
+
+}
+
+
+.footer-links h4 {
+
+    font-size: 11px;
+
+    color: var(--gold);
+
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.footer-links a {
+
+    display: block;
+
+    color: #777;
+
+    font-size: 11px;
+
+    margin-bottom: 12px;
+
+    transition: 0.3s;
+
+}
+
+
+.footer-links a:hover {
+
+    color: white;
+
+}
+
+
+.footer-bottom {
+
+    border-top: 1px solid var(--border);
+
+    padding-top: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #555;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width: 1000px) {
+
+    .navbar nav,
+    .nav-button {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .industry-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .why-grid,
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media(max-width: 700px) {
+
+    .section {
+        padding: 80px 6%;
+    }
+
+    .hero {
+        padding: 130px 6% 80px;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+        letter-spacing: -3px;
+    }
+
+    .hero-trust {
+        gap: 25px;
+        margin-top: 50px;
+    }
+
+    .award-strip {
+        padding: 20px 6%;
+    }
+
+    .award-line,
+    .award-year {
+        display: none;
+    }
+
+    .about-grid,
+    .founder-box,
+    .contact-inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stat:nth-child(2) {
+        border-right: none;
+    }
+
+    .service-grid,
+    .industry-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .industry-card {
+        height: 350px;
+    }
+
+    .feature-list {
+        grid-template-columns: 1fr;
+    }
+
+    .why-image {
+        min-height: 450px;
+    }
+
+    .image-card {
+        min-height: 450px;
+    }
+
+    .booking-form {
+        padding: 25px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-details {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
